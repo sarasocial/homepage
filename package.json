@@ -1,0 +1,30 @@
+{
+  "name": "sarasoci.al",
+  "version": "0.1.0",
+  "description": "sara website",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf _dist && rm -rf .internal/.temp",
+    "compile": "node .internal/scripts/compile.js",
+    "build": "node .internal/scripts/build.js",
+    "serve": "node .internal/scripts/serve.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarasocial/sarasocial.github.io.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sarasocial/sarasocial.github.io/issues"
+  },
+  "homepage": "https://github.com/sarasocial/sarasocial.github.io#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@catppuccin/palette": "^1.7.1",
+    "fs-extra": "^11.3.0",
+    "sass": "^1.83.0"
+  }
+}
